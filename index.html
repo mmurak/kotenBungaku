@@ -1,0 +1,43 @@
+<html>
+	<head>
+		<title>『日本古典文学大辞典』（1983-1985）検索</title>
+		<link rel="shortcut icon" href="kiwi-bird.png">
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" >
+		<meta name="viewport" content="width=device-width,initial-scale=1.0">
+		<link rel="stylesheet" href="./nihonKotenBungakuDaijiten.css">
+	</head>
+	<body>
+		<h3>岩波書店『日本古典文学大辞典 』（1983-1985）検索</h3>
+		<label for="TextEnrtry">50音順検索：<input type="textfield" id="TextEntry" placeholder="ひらがなで入力" autocomplete="off"/></label>
+		<button id="OpenMainContents">本文を表示</button>
+		<button id="OpenIndexPage">索引ページを表示</button>
+		<br>
+		<label for="TextEnrtry">本文ページ：<input type="textfield" id="PageEntry" placeholder="半角数字で入力" autocomplete="off"/></label>
+		<button id="OpenDirect">指定ページを表示</button>
+		<br>
+		<label for="TextEnrtry">各種情報：
+		<select id="Dossiers">
+			<option selected>-選択してください-</option>
+			<option>序</option>
+			<option>凡例</option>
+			<option>執筆者一覧</option>
+			<option>正誤表</option>
+			<option>難音訓一覧</option>
+			<option>仮名字体総覧（片仮名・平仮名）小林芳規編</option>
+		</select>
+		<hr>
+		<div id="DisplayArea">
+		</div>
+		<p>
+		</p>
+
+		<div id="FooterMessage" class="footer">
+		使用するには国立国会図書館デジタルコレクションの<a href="https://www.ndl.go.jp/jp/use/digital_transmission/individuals_index.html">個人向けデジタル化資料送信サービス</a>に登録、ログインしておく必要があります。
+		</div>
+
+		<script src="./assets/volInfo.js"></script>
+		<script src="./assets/phoneticIndex.js"></script>
+		<script src="./scripts/regulatorNeo.js"></script>
+		<script src="./scripts/nihonKotenBungakuDaijiten.js"></script>
+	</body>
+<html>
